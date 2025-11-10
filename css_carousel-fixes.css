@@ -1,0 +1,67 @@
+/* carousel-fixes.css
+   Evita que las imágenes del hero/carrusel se salgan del contenedor.
+   Pega este bloque al final de tu styles.css o crea este archivo y enlázalo
+   después del CSS principal para que las reglas con !important tengan efecto.
+*/
+
+/* Contenedor de la imagen: recortar y limitar tamaño */
+.hero-img,
+.home-hero-img,
+.hero-pro .hero-img,
+.hero-pro .home-hero-img {
+  overflow: hidden !important;
+  min-width: 0 !important;         /* evita crecimiento en flex containers */
+  max-width: 340px !important;     /* tamaño máximo razonable en desktop */
+  flex: 0 0 200px !important;      /* controla el comportamiento en flex */
+  box-sizing: border-box !important;
+}
+
+/* Forzar que la imagen nunca desborde (anula estilos inline con !important) */
+#hero-carousel,
+.hero-img img,
+.home-hero-img img,
+.hero-pro img,
+.hero-img > img {
+  width: 100% !important;
+  height: auto !important;
+  max-height: 320px !important;    /* evita que la imagen crezca demasiado */
+  display: block !important;
+  object-fit: contain !important;   /* mantiene la imagen completa dentro del cuadro */
+  object-position: center center !important;
+  transition: opacity .35s ease !important;
+}
+
+/* Si estás usando <img style="width:180px;height:180px"> en plantillas, esto evita overflow */
+#hero-carousel[width],
+#hero-carousel[height],
+.hero-img img[width],
+.hero-img img[height] {
+  width: 100% !important;
+  height: auto !important;
+  max-height: 320px !important;
+}
+
+/* Ajustes responsivos: en pantallas pequeñas la imagen se coloca arriba/centro */
+@media (max-width: 900px) {
+  .home-hero, .hero-pro, .home-hero {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: .8rem !important;
+  }
+  .hero-img, .home-hero-img {
+    max-width: 220px !important;
+    margin: 0 auto !important;
+    flex: 0 0 auto !important;
+  }
+  #hero-carousel, .hero-img img {
+    max-height: 220px !important;
+  }
+}
+
+/* Si prefieres que la imagen llene todo el contenedor recortando, cambia contain -> cover */
+/* #hero-carousel, .hero-img img { object-fit: cover !important; } */
+
+/* Asegurar que elementos flexibles no impongan ancho mínimo */
+.cards-pro, .hero-content, .home-hero-content {
+  min-width: 0 !important;
+}

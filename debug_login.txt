@@ -1,0 +1,193 @@
+Array
+(
+    [0] => cortezurreajuanalberto@gmail.com
+    [1] => admin
+    [2] => 
+)
+Array
+(
+    [0] => cortezurreajuanalberto@gmail.com
+    [1] => moderador
+    [2] => Array
+        (
+            [id] => 3
+            [nombre] => Juan Cortez
+            [email] => cortezurreajuanalberto@gmail.com
+            [password] => $2y$10$eCERhM3NoTEGWV5MHmpWMOK678QVcKHELbqOQrgsa4rtu2D2tZHgC
+            [role] => moderador
+            [nota] => 
+            [especialidad] => 
+            [horas_totales] => 
+            [horas_cumplidas] => 0
+            [empresa_id] => 
+            [asignado_empresa] => 
+            [ubicacion_empresa] => 
+            [foto_perfil_url] => 
+            [cedula_url] => 
+            [reset_token] => 
+            [reset_expires] => 
+        )
+
+)
+Array
+(
+    [0] => admin@empresa.com
+    [1] => admin
+    [2] => Array
+        (
+            [id] => 1
+            [nombre] => administrador
+            [email] => admin@empresa.com
+            [password] => $2y$10$3jKjT0YIOmuSVQ14U/GdQOI5j6NFtTPgUrXfxh6SZo0RnGYQtg61G
+            [role] => admin
+            [nota] => 
+            [especialidad] => 
+            [horas_totales] => 
+            [horas_cumplidas] => 0
+            [empresa_id] => 
+            [asignado_empresa] => 
+            [ubicacion_empresa] => 
+            [foto_perfil_url] => 
+            [cedula_url] => 
+            [reset_token] => 
+            [reset_expires] => 
+        )
+
+)
+Array
+(
+    [0] => admin@empresa.com
+    [1] => admin
+    [2] => Array
+        (
+            [id] => 1
+            [nombre] => administrador
+            [email] => admin@empresa.com
+            [password] => $2y$10$3jKjT0YIOmuSVQ14U/GdQOI5j6NFtTPgUrXfxh6SZo0RnGYQtg61G
+            [role] => admin
+            [nota] => 
+            [especialidad] => 
+            [horas_totales] => 
+            [horas_cumplidas] => 0
+            [empresa_id] => 
+            [asignado_empresa] => 
+            [ubicacion_empresa] => 
+            [foto_perfil_url] => 
+            [cedula_url] => 
+            [reset_token] => 
+            [reset_expires] => 
+        )
+
+)
+Array
+(
+    [0] => admin@empresa.com
+    [1] => admin
+    [2] => Array
+        (
+            [id] => 1
+            [nombre] => administrador
+            [email] => admin@empresa.com
+            [password] => $2y$10$3jKjT0YIOmuSVQ14U/GdQOI5j6NFtTPgUrXfxh6SZo0RnGYQtg61G
+            [role] => admin
+            [nota] => 
+            [especialidad] => 
+            [horas_totales] => 
+            [horas_cumplidas] => 0
+            [empresa_id] => 
+            [asignado_empresa] => 
+            [ubicacion_empresa] => 
+            [foto_perfil_url] => 
+            [cedula_url] => 
+            [reset_token] => 
+            [reset_expires] => 
+        )
+
+)
+Array
+(
+    [0] => hi@gmail.com
+    [1] => pasante
+    [2] => 
+)
+Array
+(
+    [0] => cortezurreajuanalberto@gmail.com
+    [1] => moderador
+    [2] => Array
+        (
+            [id] => 3
+            [nombre] => Juan Cortez
+            [email] => cortezurreajuanalberto@gmail.com
+            [password] => $2y$10$eCERhM3NoTEGWV5MHmpWMOK678QVcKHELbqOQrgsa4rtu2D2tZHgC
+            [role] => moderador
+            [nota] => 
+            [especialidad] => 
+            [horas_totales] => 
+            [horas_cumplidas] => 0
+            [empresa_id] => 
+            [asignado_empresa] => 
+            [ubicacion_empresa] => 
+            [foto_perfil_url] => 
+            [cedula_url] => 
+            [reset_token] => 
+            [reset_expires] => 
+        )
+
+)
+Array
+(
+    [0] => kevin@gmail.com
+    [1] => pasante
+    [2] => 
+)
+Array
+(
+    [0] => admin@empresa.com
+    [1] => admin
+    [2] => Array
+        (
+            [id] => 1
+            [nombre] => administrador
+            [email] => admin@empresa.com
+            [password] => $2y$10$3jKjT0YIOmuSVQ14U/GdQOI5j6NFtTPgUrXfxh6SZo0RnGYQtg61G
+            [role] => admin
+            [nota] => 
+            [especialidad] => 
+            [horas_totales] => 
+            [horas_cumplidas] => 0
+            [empresa_id] => 
+            [asignado_empresa] => 
+            [ubicacion_empresa] => 
+            [foto_perfil_url] => 
+            [cedula_url] => 
+            [reset_token] => 
+            [reset_expires] => 
+        )
+
+)
+Array
+(
+    [0] => admin@empresa.com
+    [1] => admin
+    [2] => Array
+        (
+            [id] => 1
+            [nombre] => administrador
+            [email] => admin@empresa.com
+            [password] => $2y$10$qUGN9WJvCi9zTIUhT/V3GehORqVNzwhPxh6i6mPydXZ3xNnGBQL02
+            [role] => admin
+            [nota] => 
+            [especialidad] => 
+            [horas_totales] => 
+            [horas_cumplidas] => 0
+            [empresa_id] => 
+            [asignado_empresa] => 
+            [ubicacion_empresa] => 
+            [foto_perfil_url] => 
+            [cedula_url] => 
+            [reset_token] => 
+            [reset_expires] => 
+        )
+
+)
